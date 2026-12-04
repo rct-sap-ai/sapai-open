@@ -30,13 +30,13 @@ A minimal Streamlit app that:
 4. returns a draft SAP as a `.docx`.
 
 That's it. No autocoding, no chat refinement, no analysis-method extraction.
-The KCL production app (`rct-sap-ai/sap-kcl`) does all of that — it iterates
+The KCL production app (`rct-sap-ai/autoSAP`) does all of that — it iterates
 freely without breaking this repo.
 
 ## What this is **not**
 
 - Not the live, iterating KCL tool. That lives at
-  <https://github.com/rct-sap-ai/sap-kcl> and serves the King's College London
+  <https://github.com/rct-sap-ai/autoSAP> and serves the King's College London
   Clinical Trials Unit.
 - Not a replacement for human statistical review. The paper makes the
   strong, evidence-based case that current LLMs are reliable for descriptive
@@ -98,5 +98,5 @@ sapai-open/
 
 If you use SAPAI or this companion implementation in your work, please cite
 the paper above and the relevant repositories
-(`rct-sap-ai/sap-kcl`, `rct-sap-ai/validation-study-analysis`,
+(`rct-sap-ai/autoSAP`, `rct-sap-ai/validation-study-analysis`,
 `rct-sap-ai/sapai-jama-sap-validation`).

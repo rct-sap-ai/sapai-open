@@ -21,7 +21,7 @@ dependencies = [
 Paper = "https://doi.org/10.64898/2026.03.19.26348626"
 Source = "https://github.com/rct-sap-ai/sapai-open"
 "Validation prompts" = "https://github.com/rct-sap-ai/sapai-jama-sap-validation"
-"Main app" = "https://github.com/rct-sap-ai/sap-kcl"
+"Main app" = "https://github.com/rct-sap-ai/autoSAP"
 
 [tool.setuptools.packages.find]
 where = ["."]
